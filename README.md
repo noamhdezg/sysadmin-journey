@@ -13,18 +13,18 @@
 
 ---
 
-## Project Description
-
-This repository documents my progress and early hands-on projects in system administration (**SysAdmin**). It contains guides for configuring professional environments on Linux, mastering the FHS (*Filesystem Hierarchy Standard*), version control with Git, setting up SSH keys, and the initial deployment of secure services.
-
----
-
 ## Table of Contents
 
 - [Project Description](#project-description)
 - [Table of Contents](#table-of-contents)
 - [Repository Features](#repository-features)
 - [Directory Structure](#directory-structure)
+
+---
+
+## Project Description
+
+This repository documents my progress and early hands-on projects in system administration (**SysAdmin**). It contains guides for configuring professional environments on Linux, mastering the FHS (*Filesystem Hierarchy Standard*), version control with Git, setting up SSH keys, and the initial deployment of secure services.
 
 ---
 
