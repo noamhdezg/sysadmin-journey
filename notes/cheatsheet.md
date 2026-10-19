@@ -22,3 +22,15 @@
 	Authetication key via ssh to github.
 	-t: use for a values "ed25519 (default)"
 
+
+## Linux
+
+### pwd: 
+	Print the name of you actually directory
+### ls: 
+	List the contents
+	-a: Put all
+	-l: Long list format
+	-h: Print sizes in the list
+### tree: 
+	List the contents like a tree format.
