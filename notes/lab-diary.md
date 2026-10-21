@@ -9,3 +9,4 @@ ip a 			  --> Check the IP address
 systemctl status ssh      --> Check the SSH status
 (Lenovo) ssh user@IP-VAIO --> Connect via SSH
 ```
+
