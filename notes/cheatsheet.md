@@ -34,3 +34,16 @@
 	-h: Print sizes in the list
 ### tree: 
 	List the contents like a tree format.
+### less: 
+	Display content file line by line.
+### head: 
+	Display firts 10 lines in file
+	With specficication ex: 
+	-n: Display the specfied number of lines.
+### cat:
+	Concatenate files and print on the standard output.
+### tail:
+	Output the last part of files
+	With -n: Display the specfied number of lines.
+### find: 
+	Search files in a directory hierarchy.
