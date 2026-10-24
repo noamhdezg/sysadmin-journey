@@ -16,6 +16,7 @@
 
 * **Exhaustive search with `find`:**
   Executed `find / -name config.conf 2>/dev/null` to search from root while suppressing error output.
+  
   ![Find Execution](images/commandfind.png)
 
   *Result:* Only two user configuration files were found (`deepin-image-viewer` and `neofetch`).
@@ -26,7 +27,6 @@
   ![Locate Execution](images/commandlocalte.png)
 
   *Result:* Returned the same user files along with internal package configuration files under `/var/lib/dpkg/info/`.
-
 
 ### 4. Root Cause
 
@@ -39,5 +39,3 @@
 3. **Restoration & Verification:** Restore or move `config.conf` back to its designated path, ensure correct file permissions (e.g., `chmod 644 config.conf`), and confirm the service starts without error.
 
 ---
-
-Would you like to practice explaining a specific English error message or move on to the next day's task?
