@@ -1,4 +1,3 @@
----
 
 ## Incident Report: File Search and Resolution (`config.conf`)
 
