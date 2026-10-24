@@ -1,7 +1,8 @@
 ## 10 Essential Navigation & Inspection Commands
 
-1. **`pwd`** — Print the absolute path of the current working directory.
- ``` pwd
+1. **`pwd`** — Print the absolute path of the current working directory. 
+``` 
+pwd
  ```
 
 2. **`ls -la`** — List all files including hidden ones with detailed permissions.
