@@ -47,3 +47,6 @@
 	With -n: Display the specfied number of lines.
 ### find: 
 	Search files in a directory hierarchy.
+### id: 
+	Show the id of user
+
