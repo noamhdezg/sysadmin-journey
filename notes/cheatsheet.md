@@ -50,3 +50,5 @@
 ### id: 
 	Show the id of user
 
+### chmod:
+	Changes files mode in bits.
