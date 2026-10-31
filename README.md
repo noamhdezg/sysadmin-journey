@@ -39,9 +39,22 @@ This repository documents my progress and early hands-on projects in system admi
 
 ```text
 sysadmin-foundations-portfolio/
+│
+├── LICENSE
+├── README.md
+├── docs/
+│   ├── TROUBLESHOOTING.md
+│   └── images/
+│       ├── commandfind.png
+│       └── commandlocalte.png
 ├── notes/
 │   ├── cheatsheet.md
-│   ├── day2-ssh-git.md
-│   └── lab-diary.md
-├── LICENSE
-└── README.md
+│   ├── diary.md
+│   ├── lab-diary.md
+│   └── Projects/
+│       └── guide-fhs/
+│           ├── 10_essenstial_nav.md
+│           ├── README.md
+│           └── fhs.md
+└── weekly-reviews/
+    └── semana-01.md
