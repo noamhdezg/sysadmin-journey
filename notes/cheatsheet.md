@@ -52,3 +52,18 @@
 
 ### chmod:
 	Changes files mode in bits.
+### ps aux: 
+	List proccess, with user format:
+		- a --> Incluyed all users proccess
+		- u --> Show the %CPU, %MEM
+		- x --> Procces without terminal (daemons, services)
+### sleep: 
+	Pause the execution process:
+	With numbers, you can put days, seconds or infinity time.
+	Example:
+	With sleep 300 --> The duration is 5 minutes, because, 300 seconds is equal to 5 minutes.
+	And with "&" you can put in background.
+### kill:
+	Terminate a process.
+	With kill -15 PID --> End the process orderly. Is a SIGTERM (signal 15)
+	With kill -9 PID --> Force to the kernel end the process immendiately. Is a SIGKILL (signal 9)
