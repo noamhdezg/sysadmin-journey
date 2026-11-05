@@ -124,3 +124,76 @@ drwxrws--- 2 root proyecto 4096 oct 31 07:30 project-lab
 > * `---` (Others): Restricted access.
 ---
 
+# 3 Lab Diary: Managing Services with systemctl
+
+**Objective:** Understand and apply system service unit management on Linux using `systemctl` (`start`, `stop`, `enable`, `disable`, `status`) and inspect failed services.
+
+---
+
+## 1. Laboratory Documentation (Main Practice)
+
+### 1.1 Status Check and Failed Services Inspection
+
+- **Action performed:** Checked the status of the SSH service and listed any failed system units.
+- **Commands executed:**
+  ```bash
+  systemctl status ssh
+  systemctl list-units --failed
+  ```
+- **Result:** 
+  * `systemctl status ssh` showed the `ssh.service` unit as `active (running)`.
+  * `systemctl list-units --failed` returned `0 loaded units listed`, confirming that no services are currently in a failed state.
+
+---
+
+### 1.2 Management Lifecycle (`stop` / `start` / `disable` / `enable`)
+
+#### Service: `ssh`
+- **Action performed:** Stopped and disabled the SSH service to verify immediate and persistent state changes.
+- **Commands executed:**
+  ```bash
+  sudo systemctl stop ssh
+  sudo systemctl disable ssh
+  systemctl status ssh
+  ```
+- **Result:** The service transitioned to `inactive (dead)` state and its boot configuration changed to `disabled`. It was subsequently reactivated with:
+  ```bash
+  sudo systemctl enable --now ssh
+  ```
+
+#### Service: `cron`
+- **Action performed:** Enabled and started the scheduled tasks service (`cron`) simultaneously.
+- **Commands executed:**
+  ```bash
+  sudo systemctl enable --now cron
+  systemctl status cron
+  ```
+- **Result:** The `cron.service` unit became active (`active (running)`) and was configured to start automatically at boot time (`enabled`).
+
+---
+
+## 2. Lab Summary
+
+Today, I practiced managing system services on Linux using `systemctl` commands. I checked the status of `ssh` and `cron` services, toggled their runtime states, and verified system health with `systemctl list-units --failed`. Finally, I re-configured SSH to run on a custom port and validated the unit configuration.
+
+---
+
+## 3. Lab Extension / Variant 
+
+### Scenario: Configuring SSH on an Alternative Port (Port 2222)
+
+- **Objective:** Change the default listening port for the SSH service to test service configuration reload.
+- **Steps taken:**
+  1. Edited the OpenSSH configuration file `/etc/ssh/sshd_config` to change the directive `Port 22` to `Port 2222`.
+  2. Restarted the SSH service using `systemctl`.
+  3. Verified sockets and service status.
+- **Commands executed:**
+  ```bash
+  sudo sed -i 's/#Port 22/Port 2222/' /etc/ssh/sshd_config
+  sudo systemctl restart ssh
+  systemctl status ssh
+  sudo ss -tulpn | grep 2222
+  ```
+- **Result:**
+  * The `ssh.service` unit restarted successfully.
+  * The command `ss -tulpn` confirmed that `sshd` is listening for incoming connections on the socket `0.0.0.0:2222` instead of the default port 22.
