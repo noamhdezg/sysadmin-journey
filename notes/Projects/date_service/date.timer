@@ -1,0 +1,10 @@
+[Unit]
+Description=Run date service every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+Persistent=true
+Unit=date.service
+
+[Install]
+WantedBy=timers.target
