@@ -82,7 +82,9 @@
 	dpkg -l | grep name_of_pack --> Check whether a specific package is installed.
 	dpkg -L --> Check which files belong to an installed package
 	dpkg -S /your/route/to/file --> Find out which package a specific file on your system
-	
+	dpkg -s "package" --> Check the state package in the local database
+	dpkg-query -W "package" --> Check the information of version installed.
+		
 
 ### tree:
 	List contents of directories
