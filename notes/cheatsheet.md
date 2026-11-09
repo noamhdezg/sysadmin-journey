@@ -67,3 +67,28 @@
 	Terminate a process.
 	With kill -15 PID --> End the process orderly. Is a SIGTERM (signal 15)
 	With kill -9 PID --> Force to the kernel end the process immendiately. Is a SIGKILL (signal 9)
+
+### dpkg:
+	A tool used in Linux distributions to install, remove, run, and manage packages with the .deb extension
+
+	Like apt or apt-get, it installs or searches for packages remotely in a cloud repository.
+	In contrast, dpkg uses local packages; that is, it does not connect to the Internet, 
+	does not check for missing updates or new files, and relies solely on the local package.
+	
+	Functions: 
+	sudo dpkg -i name_of_pack.deb --> Install the package
+	sudo dpkg -r name_of_pack --> Uninstall a package
+	dpkg -l --> List all installed packages
+	dpkg -l | grep name_of_pack --> Check whether a specific package is installed.
+	dpkg -L --> Check which files belong to an installed package
+	dpkg -S /your/route/to/file --> Find out which package a specific file on your system
+	
+
+### tree:
+	List contents of directories
+	
+	- a --> Incluide hidden files tree -a
+	- d --> Display directories only
+	- L 2 --> Limits the directory traversal
+	Data: No execute only tree without limits functions, because he's list all directories and systems complete.
+	
