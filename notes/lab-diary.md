@@ -197,3 +197,6 @@ Today, I practiced managing system services on Linux using `systemctl` commands.
 - **Result:**
   * The `ssh.service` unit restarted successfully.
   * The command `ss -tulpn` confirmed that `sshd` is listening for incoming connections on the socket `0.0.0.0:2222` instead of the default port 22.
+
+### Automatic updates (unattended-upgrades)
+<--Pending: Documentation and installation-->
