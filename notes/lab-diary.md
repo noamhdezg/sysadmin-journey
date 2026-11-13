@@ -199,4 +199,35 @@ Today, I practiced managing system services on Linux using `systemctl` commands.
   * The command `ss -tulpn` confirmed that `sshd` is listening for incoming connections on the socket `0.0.0.0:2222` instead of the default port 22.
 
 ### Automatic updates (unattended-upgrades)
-<--Pending: Documentation and installation-->
+
+- **Preview before the content:**
+  * Installed the `unattended-upgrades`
+  * Review the automatization updates configuration
+  * Checked the APT periodic settings
+  * Executed a `dry-run` to simulate the updates automatic
+  * Inspected the logs files
+- **Commands used:**
+```bash
+sudo apt update -> Updates the list packages
+sudo apt install unattended-upgrades -> Install the package necessary for this lab
+dpkg -l unattended-upgrades -> Check if the package is successfully install
+sudo nano /etc/apt/apt.conf.d/50unattended-upgrades -> Consult the setting of the updates allowed
+cat /etc/apt/apt.conf.d/20auto-upgrades -> Inspect the regularity of the updates
+systemctl list-timers --all | grep apt -> Checks timers of APT
+sudo unattended-upgrade --dry-run -d -> take a dry test (verify the mechanism, not install anything)
+ls /var/log/unattended-upgrades/ -> List the directory of the logs
+```
+- **Aside:**
+The command `cat /etc/apt/apt.conf.d/20auto-upgrades` 
+does not exist by default in Debian; the package is installed, 
+but does not create the configuration file.
+I use the assistant of configuration:
+sudo dpkg-reconfigure -plow unattended-upgrades
+Reconfigure the package and change the preferences.
+With -plow give an interface with questions.
+
+- **Clonlusion:**
+The package was installed successfully, but I reviewed and solved a one unreal file. 
+Its configuration was reviewed to understand which package origins are allowed and how automatic updates are scheduled.
+A **dry run** was performed to simulate the update process without installing packages. 
+Finally, the log directory was inspected to verify the available execution records.
