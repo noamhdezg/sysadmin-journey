@@ -23,10 +23,10 @@ sudo usermod -aG libvirt,kvm $USER
 ## 4. Verification 
 Commands:
 ```bash
-ls -l /dev/kvm
-groups
-virsh list --all
-systemctl status libvirtd
+ls -l /dev/kvm # Check KVM device permissions
+groups # Verify libvirt & kvm group membership
+virsh list --all # Check connection to system VMs (qemu:///system)
+systemctl status libvirtd # Ensure libvirt service is running
 ```
 
 Here we can view the following:
