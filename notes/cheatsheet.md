@@ -94,3 +94,32 @@
 	- L 2 --> Limits the directory traversal
 	Data: No execute only tree without limits functions, because he's list all directories and systems complete.
 	
+
+# Linux / Bash Cheatsheet
+
+## Session 01 - First Script
+
+### Navigation and files
+
+- `pwd`: Prints the current working directory.
+- `ls -la`: Lists all files, including hidden files, with detailed information.
+- `touch hola.sh`: Creates an empty file or updates its timestamp.
+- `cat hola.sh`: Displays the contents of a file.
+
+### Script execution
+
+- `#!/usr/bin/env bash`: Specifies Bash as the script interpreter.
+- `chmod +x hola.sh`: Adds execute permission to the script.
+- `./hola.sh`: Executes the script from the current directory.
+
+### System information
+
+- `echo $USER`: Prints the current username.
+- `hostname`: Displays the system hostname.
+- `date`: Displays the current date and time.
+- `echo $USER $(hostname)`: Prints the username and hostname.
+
+### Documentation
+
+- `man chmod`: Opens the manual page for chmod.
+- `chmod --help`: Displays command usage information.
