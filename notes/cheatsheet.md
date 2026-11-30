@@ -119,7 +119,123 @@
 - `date`: Displays the current date and time.
 - `echo $USER $(hostname)`: Prints the username and hostname.
 
-### Documentation
 
-- `man chmod`: Opens the manual page for chmod.
-- `chmod --help`: Displays command usage information.
+## Bash Conditionals
+
+### Conditional expressions
+
+```bash
+test -f /etc/passwd
+```
+Checks whether a regular file exists.
+
+```bash
+[ -f /etc/passwd ]
+```
+Checks whether the specified path is a regular file.
+
+```bash
+[[ -f /etc/passwd ]]
+```
+Checks whether a regular file exists using Bash conditional syntax.
+
+## File operators
+
+```bash
+[[ -e "$FILE" ]]
+```
+Checks whether a path exists.
+
+```bash
+[[ -f "$FILE" ]]
+```
+Checks whether a regular file exists.
+
+```bash
+[[ -d "$DIR" ]]
+```
+Checks whether a directory exists.
+
+```bash
+[[ -r "$FILE" ]]
+```
+Checks whether the current user can read a file.
+
+```bash
+[[ -w "$FILE" ]]
+```
+Checks whether the current user can write to a file.
+
+```bash
+[[ -x "$FILE" ]]
+```
+Checks whether the current user can execute a file.
+
+## Numeric comparison operators
+
+```bash
+[[ "$A" -eq "$B" ]]
+```
+Checks whether two integers are equal.
+
+```bash
+[[ "$A" -ne "$B" ]]
+```
+Checks whether two integers are different.
+
+```bash
+[[ "$A" -lt "$B" ]]
+```
+Checks whether A is less than B.
+
+```bash
+[[ "$A" -le "$B" ]]
+```
+Checks whether A is less than or equal to B.
+
+```bash
+[[ "$A" -gt "$B" ]]
+```
+Checks whether A is greater than B.
+
+```bash
+[[ "$A" -ge "$B" ]]
+```
+Checks whether A is greater than or equal to B.
+
+## Root verification
+
+```bash
+[[ "$EUID" -eq 0 ]]
+```
+Checks whether the effective user ID is root.
+
+## Logical operators
+
+```bash
+[[ CONDITION ]] && echo "Success"
+```
+Executes a command if the condition is true.
+
+```bash
+[[ CONDITION ]] || echo "Error"
+```
+Executes a command if the condition is false.
+
+## Exit status
+
+```bash
+echo $?
+```
+Displays the exit status of the last command.
+
+```bash
+exit 0
+```
+Terminates the script successfully.
+
+```bash
+exit 1
+```
+Terminates the script with an error status.
+
