@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # System information
@@ -13,8 +12,8 @@ echo "       SYSTEM INFORMATION"
 echo "================================"
 
 # User input
-read -p "Enter your name: " nombre
-read -p "Enter your job title: " puesto
+read -rp "Enter your name: " nombre
+read -rp "Enter your job title: " puesto
 
 # Display information
 echo ""
