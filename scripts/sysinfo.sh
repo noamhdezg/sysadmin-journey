@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-set -u
+set -Eeuo pipefail
 
 HOSTNAME=$(hostname)
 KERNEL=$(uname -r)

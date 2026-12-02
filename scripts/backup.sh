@@ -2,7 +2,7 @@
 
 # Create a backup of the user's home directory.
 
-set -u
+set -Eeuo pipefail
 
 BACKUP_DIR="$HOME/backups"
 SOURCE_DIR="$HOME"

@@ -24,8 +24,10 @@ fi
 
 if [[ -r "$FILE" ]]; then
 	echo "[OK] El archivo tiene permisos de lectura"
+	exit 1
 else
 	echo "[WARNING] No tienes permisos de lectura"
+	exit 2
 fi
 
 echo "================================"
