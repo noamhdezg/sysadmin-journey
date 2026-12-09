@@ -239,3 +239,68 @@ exit 1
 ```
 Terminates the script with an error status.
 
+## Redirection Operators
+
+### 1. Redirect standard output
+
+```bash
+ls /etc > salida.txt
+```
+
+Redirects standard output to a file, overwriting its contents.
+
+### 2. Append standard output
+
+```bash
+echo hola >> registro.txt
+```
+
+Appends standard output to the end of a file.
+
+### 3. Redirect standard error
+
+```bash
+ls /noexiste 2> errores.txt
+```
+
+Redirects standard error to a file.
+
+### 4. Redirect stdout and stderr
+
+```bash
+ls /etc /noexiste > todo.txt 2>&1
+```
+
+Redirects both standard output and standard error to the same file.
+
+### 5. Use tee
+
+```bash
+echo hola | tee f.txt
+```
+
+Writes standard input to a file and standard output.
+
+### 6. Log command execution
+
+```bash
+./deploy.sh > deploy.log 2>&1
+```
+
+Saves both standard output and standard error to a log file.
+
+### 7. Display and save output
+
+```bash
+./deploy.sh 2>&1 | tee deploy.log
+```
+
+Displays command output on the terminal and saves it to a log file.
+
+### 8. Redirect stdin
+
+```bash
+cat < entrada.txt
+```
+
+Reads standard input from a file.
