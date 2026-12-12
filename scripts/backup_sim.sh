@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+exec >> activity.log 2>> error.log
+
 set -u
 
 echo "[INFO] Launching simulation support"
