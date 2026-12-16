@@ -13,3 +13,4 @@ echo "Supporting evidence" > /root/try_backup.txt
 
 echo "[INFO] Checks complete. Waited 30 seconds before finishing"
 
+sleep 30

@@ -31,4 +31,5 @@ CapabilityBoundingSet=
 UMask=0027
 
 # Allow write access only to the log path (since ProtectSystem=strict locks down the disk)
-ReadWritePaths=/var/log/date-service/
+LogsDirectory=date-service
+LogsDirectoryMode=0750

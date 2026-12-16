@@ -35,10 +35,10 @@ journalctl -u ssh -n 20
 Output:
 
 ```text
-dic 11 16:15:10 Slim-Noam systemd[1]: Starting ssh.service - OpenBSD Secure Shell serv>
-dic 11 16:15:10 Slim-Noam sshd[341840]: Server listening on 0.0.0.0 port 22.
-dic 11 16:15:10 Slim-Noam sshd[341840]: Server listening on :: port 22.
-dic 11 16:15:10 Slim-Noam systemd[1]: Started ssh.service - OpenBSD Secure Shell serve>
+dic 11 16:15:10 sysadmin systemd[1]: Starting ssh.service - OpenBSD Secure Shell serv>
+dic 11 16:15:10 sysadmin sshd[341840]: Server listening on 0.0.0.0 port 22.
+dic 11 16:15:10 sysadmin sshd[341840]: Server listening on :: port 22.
+dic 11 16:15:10 sysadmin systemd[1]: Started ssh.service - OpenBSD Secure Shell serve>
 
 ```
 
@@ -52,13 +52,13 @@ sudo journalctl -u ssh --no-pager | grep 'Failed password'
 Output:
 
 ```text
-sep 13 11:16:18 debian sshd-session[851]: Failed password for nohano from <IP_1> port 56484 ssh2
-sep 13 11:16:29 debian sshd-session[851]: Failed password for nohano from <IP_1> port 56484 ssh2
-oct 17 11:40:02 debian sshd-session[1448]: Failed password for nohano from <IP_2> port 38736 ssh2
-oct 17 11:40:09 debian sshd-session[1448]: Failed password for nohano from <IP_2> port 38736 ssh2
-oct 17 13:47:36 debian sshd-session[1417]: Failed password for nohano from <IP_2> port 51236 ssh2
-oct 19 18:25:20 debian sshd-session[1439]: Failed password for nohano from <IP_2> port 42046 ssh2
-nov 10 15:55:16 debian sshd-session[1434]: Failed password for nohano from <IP_3> port 44126 ssh2
+sep 13 11:16:18 debian sshd-session[851]: Failed password for labuser from <IP_1> port 56484 ssh2
+sep 13 11:16:29 debian sshd-session[851]: Failed password for labuser from <IP_1> port 56484 ssh2
+oct 17 11:40:02 debian sshd-session[1448]: Failed password for labuser from <IP_2> port 38736 ssh2
+oct 17 11:40:09 debian sshd-session[1448]: Failed password for labuser from <IP_2> port 38736 ssh2
+oct 17 13:47:36 debian sshd-session[1417]: Failed password for labuser from <IP_2> port 51236 ssh2
+oct 19 18:25:20 debian sshd-session[1439]: Failed password for labuser from <IP_2> port 42046 ssh2
+nov 10 15:55:16 debian sshd-session[1434]: Failed password for labuser from <IP_3> port 44126 ssh2
 
 ```
 
@@ -88,7 +88,7 @@ sudo journalctl -u ssh --no-pager | grep 'Failed password' | awk '{for(i=1;i<=NF
 Output:
 
 ```text
-7 nohano
+7 labuser
 ```
 
 ## Explain NF

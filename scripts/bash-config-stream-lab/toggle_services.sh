@@ -3,6 +3,7 @@
 set -euo pipefail
 
 CONFIG_FILE="/tmp/lab_bash_sed/services.conf"
+BACKUP_FILE="${CONFIG_FILE}.bak"
 TARGET_SERVICES=(ssh cron)
 
 if [[ ! -f "$CONFIG_FILE" ]]; then

@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
 FILE="${1:-/etc/passwd}"
 
 echo "================================"
@@ -12,7 +14,7 @@ if [[ ! -e "$FILE" ]]; then
 fi
 
 if [[ ! -f "$FILE" ]]; then
-	echo "[ERROR] La ruta no es una archivo regular: $FILE"
+	echo "[ERROR] La ruta no es un archivo regular: $FILE" >&2
 	exit 2
 fi
 
@@ -24,9 +26,9 @@ fi
 
 if [[ -r "$FILE" ]]; then
 	echo "[OK] El archivo tiene permisos de lectura"
-	exit 1
+
 else
-	echo "[WARNING] No tienes permisos de lectura"
+	echo "[WARNING] No tienes permisos de lectura" >&2
 	exit 2
 fi
 

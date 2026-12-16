@@ -64,7 +64,6 @@ if ! check_root; then
     printf 'Warning: Executing without root privileges...\n' >&2
 fi
 
-check_root
 
 printf '========================================\n'
 printf 'REPORT PREPARED ON:\n'

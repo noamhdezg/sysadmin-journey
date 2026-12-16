@@ -5,7 +5,7 @@
 | **`/boot`** | Directory | System boot loader files, GRUB configuration, and Linux kernels. | `/boot/vmlinuz-6.12.113+deb13-amd64` |
 | **`/dev`** | Directory | Special device files representing physical and virtual hardware. | `/dev/sda1`, `/dev/tty`, `/dev/null` |
 | **`/etc`** | Directory | System-wide configuration files for applications and services. | `/etc/fstab`, `/etc/ssh/sshd_config`, `/etc/apt/sources.list` |
-| **`/home`** | Directory | Home directories for regular system users. | `/home/user_vaio`, `/home/nohano`, `/home/admin` |
+| **`/home`** | Directory | Home directories for regular system users. | `/home/user_vaio`, `/home/labuser`, `/home/admin` |
 | **`/lib`** | Symlink (`-> usr/lib`) | Essential shared libraries required by binaries in `/bin` and `/sbin`. | `/usr/lib/x86_64-linux-gnu` |
 | **`/media`** | Directory | Mount points for removable media (USB drives, CD-ROMs). | `/media/cdrom0` |
 | **`/mnt`** | Directory | Temporary mount point for manually mounting filesystems. | `/mnt` |
