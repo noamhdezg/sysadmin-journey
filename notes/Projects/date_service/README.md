@@ -32,7 +32,7 @@ Content of `/usr/local/bin/date.sh`:
 #!/usr/bin/env bash
 set -euo pipefail
 
-printf '%s\n' "$(date '+%Y-%m-%d %H:%M:%S %Z')" >> /tmp/date.log
+printf '%s\n' "$(date '+%Y-%m-%d %H:%M:%S %Z')" >> /var/log/date-service/date.log
 
 ```
 
@@ -55,9 +55,9 @@ sudo useradd --system --no-create-home --shell /usr/sbin/nologin date
 Create an empty log file and assign ownership to the `date` user:
 
 ```bash
-sudo touch /tmp/date.log
-sudo chown date:date /tmp/date.log
-sudo chmod 0640 /tmp/date.log
+sudo touch /var/log/date-service/date.log
+sudo chown date:date /var/log/date-service/date.log
+sudo chmod 0640 /var/log/date-service/date.log
 
 ```
 
@@ -104,7 +104,7 @@ CapabilityBoundingSet=
 UMask=0027
 
 # Allow write access only to the log path (since ProtectSystem=strict locks down the disk)
-ReadWritePaths=/tmp/date.log
+ReadWritePaths=/var/log/date-service/date.log
 
 ```
 
@@ -180,7 +180,7 @@ sudo systemctl start date.service
 
 * **Check if it's writing to the log file:**
 ```bash
-tail -f /tmp/date.log
+tail -f /var/log/date-service/date.log
 
 ```
 
@@ -198,5 +198,5 @@ sudo journalctl -u date.service -n 20
 ## Common Errors I Ran Into
 
 * **Error `Exit status 203/EXEC`:** Happens if you mess up the path in `ExecStart` or forget to make the script executable (`chmod +x` / `chmod 755`).
-* **Permission denied on `/tmp/date.log`:** When `ProtectSystem=strict` is enabled, systemd blocks disk writes globally. You must make sure to include the `ReadWritePaths=/tmp/date.log` directive in the `[Service]` section.
+* **Permission denied on `/var/log/date-service/date.log`:** When `ProtectSystem=strict` is enabled, systemd blocks disk writes globally. You must make sure to include the `ReadWritePaths=/var/log/date-service/date.log` directive in the `[Service]` section.
 * **Service shows as `inactive (dead)`:** For `oneshot` services, this is **completely normal**. The process finishes its job in a split second and dies. What matters is that the `.timer` remains active.
