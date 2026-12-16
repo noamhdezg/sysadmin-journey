@@ -1,14 +1,14 @@
-<h1 align="center">Sysadmin Foundations Portfolio</h1>
+<h1 align="center">SysAdmin Journey</h1>
 
 <p align="center">
-    <b>Learning and personal journey toward becoming a sysadmin, with a focus on lab work, Linux fundamentals, networking, and automation.</b>
+    <b>My hands-on journey to become a Systems Administrator. Here I share what I learn and the projects I build while working with Linux, Bash, systemd, SSH, and virtualization.</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-IN%20PROGRESS-blue" alt="Status">
-  <img src="https://img.shields.io/badge/OS-Linux%20%2F%20Debian-orange" alt="OS">
-  <img src="https://img.shields.io/badge/Tools-Git%20%2F%20Bash%20%2F%20SSH-green" alt="Tools">
-  <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License">
+    <img src="https://img.shields.io/badge/Status-IN%20PROGRESS-blue" alt="Status">
+    <img src="https://img.shields.io/badge/OS-Debian%20%2F%20Ubuntu-orange" alt="OS">
+    <img src="https://img.shields.io/badge/Tools-Git%20%7C%20Bash%20%7C%20SSH%20%7C%20systemd%20%7C%20KVM-green" alt="Tools">
+    <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License">
 </p>
 
 ---
@@ -16,7 +16,6 @@
 ## Table of Contents
 
 - [Project Description](#project-description)
-- [Table of Contents](#table-of-contents)
 - [Repository Features](#repository-features)
 - [Directory Structure](#directory-structure)
 
@@ -24,37 +23,79 @@
 
 ## Project Description
 
-This repository documents my progress and early hands-on projects in system administration (**SysAdmin**). It contains guides for configuring professional environments on Linux, mastering the FHS (*Filesystem Hierarchy Standard*), version control with Git, setting up SSH keys, and the initial deployment of secure services.
+This repository is where I share my progress in Linux System Administration (**SysAdmin**).
+I use it to save my notes, practice with Linux commands, build Bash scripts, and work on small projects. I also add reports about problems I find and how I solve them.
+My main goal is to get more experience with Linux systems and learn how to manage and maintain them.
 
 ---
 
 ## Repository Features
 
-- **Professional Environment:** Initial Git/GitHub setup and workspace structuring.
-- **Linux Fundamentals:** First steps in the command line, basic command management, and system understanding.
+- **Linux Basics & FHS:** Learning how the Linux file system works, file permissions (`chmod`, `chown`, `SGID`), pipes, filters, and package management with `apt` and `dpkg`.
+- **Bash Scripting & Automation:** Creating Bash scripts to automate common tasks. I practice using `set -Eeuo pipefail`, redirections, `sed`, and basic system checks. I also test my scripts with `ShellCheck`.
+- **Services & Security:** Creating and managing `systemd` services and timers. I also practice basic security settings, such as `ProtectSystem=strict`, `NoNewPrivileges`, and `LogsDirectory`. Other topics include SSH security and automatic updates with `unattended-upgrades`.
+- **Virtualization & Labs:** Setting up virtual machines with `KVM` and `libvirt`. I use Debian and Ubuntu to build and test my own lab environments.
+- **Troubleshooting:** Writing reports about problems I find while working with Linux. These include service startup problems, file redirection errors, and Bash script issues. I also explain how I found and fixed each problem.
 
 ---
 
 ## Directory Structure
 
 ```text
-sysadmin-foundations-portfolio/
-│
+sysadmin-journey/
 ├── LICENSE
 ├── README.md
 ├── docs/
-│   ├── TROUBLESHOOTING.md
 │   └── images/
-│       ├── commandfind.png
-│       └── commandlocalte.png
+│       ├── command-find.png
+│       └── command-locate.png
+├── labs/
+│   ├── README.md
+│   └── bash-scripting/
+│       └── labs-reports.md
 ├── notes/
 │   ├── cheatsheet.md
-│   ├── diary.md
+│   ├── first-vm-km.md
+│   ├── guide-pract.md
 │   ├── lab-diary.md
+│   ├── pipes-filters.md
+│   ├── bash-variables-and-quotes/
+│   │   ├── README.md
+│   │   └── info_system.sh
 │   └── Projects/
-│       └── guide-fhs/
-│           ├── 10_essenstial_nav.md
-│           ├── README.md
-│           └── fhs.md
+│       ├── date-service/
+│       │   ├── README.md
+│       │   ├── date.service
+│       │   ├── date.sh
+│       │   └── date.timer
+│       ├── guide-fhs/
+│       │   ├── 10-essential-nav.md
+│       │   ├── README.md
+│       │   └── fhs.md
+│       └── users-and-groups/
+│           └── README.md
+├── scripts/
+│   ├── README.md
+│   ├── backup-sim.sh
+│   ├── backup.sh
+│   ├── check-system.sh
+│   ├── count-logs.sh
+│   ├── disk-usage.sh
+│   ├── sysinfo-vaio.sh
+│   ├── sysinfo.sh
+│   └── bash-config-stream-lab/
+│       ├── README.md
+│       ├── check_hosts.sh
+│       ├── hosts_input.txt.example
+│       ├── services.conf.example
+│       └── toggle_services.sh
+├── troubleshooting/
+│   ├── incident-001-stream-redirection.md
+│   ├── missing-config-file.md
+│   ├── ssh_nostart.md
+│   └── bash-ts/
+│       ├── report-ts.md
+│       └── script.sh
 └── weekly-reviews/
+    ├── apt-week.md
     └── semana-01.md
