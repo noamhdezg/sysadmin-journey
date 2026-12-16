@@ -1,0 +1,4 @@
+service_ssh=disabled
+service_cron=disabled
+service_nginx=disabled
+service_ssh_backup=disabled
