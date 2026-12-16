@@ -10,7 +10,7 @@ This directory contains Bash scripts for common Linux system administration task
 | sysinfo.sh | Displays basic system information. |
 | disk-usage.sh | Displays filesystem disk usage. |
 | backup.sh | Creates a compressed backup of the home directory. |
-
+| sysinfo-vaio.sh | Displays detailed system information along with available functions. |
 ## Requirements
 
 - Linux
