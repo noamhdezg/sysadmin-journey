@@ -96,6 +96,3 @@ sysadmin-journey/
 │   └── bash-ts/
 │       ├── report-ts.md
 │       └── script.sh
-└── weekly-reviews/
-    ├── apt-week.md
-    └── semana-01.md
