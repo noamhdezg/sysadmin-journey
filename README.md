@@ -96,3 +96,15 @@ sysadmin-journey/
 │   └── bash-ts/
 │       ├── report-ts.md
 │       └── script.sh
+
+
+## Related Repositories
+
+### Linux System Administration Scripts
+
+A collection of reusable Bash tools for Linux administration,
+monitoring, troubleshooting and automation.
+
+Repository:
+
+https://github.com/noamhdezg/scripts
