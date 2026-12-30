@@ -304,3 +304,15 @@ cat < entrada.txt
 ```
 
 Reads standard input from a file.
+
+
+## Network diagnostics
+
+- `ip a`
+  - Show network interfaces and their IP addresses.
+
+- `ip r`
+  - Display the kernel IP routing table.
+
+- `ping -c 3 8.8.8.8`
+  - Send three ICMP echo requests to test IP reachability.
